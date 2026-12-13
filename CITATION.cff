@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as shown below."
+title: "AI Playground"
+type: software
+authors:
+  - name: "StarsInTheEyes"
+    website: "https://github.com/orik007"
+repository-code: "https://github.com/orik007/ai-playground"
+license: MIT
