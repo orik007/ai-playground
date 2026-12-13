@@ -19,3 +19,5 @@ Výpis obsahuje názvy uzlů, sdílené geometrie, materiály a odhad počtu tro
 - Před zveřejněním ověřte ročník a výbavu, původ souboru i možnost redistribuce. Zaznamenejte autora, odkaz, licenci a provedené úpravy.
 
 Lokální kandidáty ukládejte do adresáře candidates/, který Git ignoruje.
+
+[Zadání projektu a plán první ukázky](ZADANI.md)
